@@ -1,0 +1,8 @@
+{
+  "name": "Enterprise LAN Messenger",
+  "description": "A secure, real-time internal communication system for local networks, featuring messaging, voice calls, and file sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
